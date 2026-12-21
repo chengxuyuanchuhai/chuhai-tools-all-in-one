@@ -128,6 +128,7 @@
 | [Google Analytics](https://analytics.google.com/) | 谷歌的分析平台 |
 | [Bing Webmaster](https://www.bing.com/webmasters/) | 微软的站长工具 |
 | [Yandex](https://webmaster.yandex) | 俄罗斯的搜索引擎 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 
 ## 资源链接
